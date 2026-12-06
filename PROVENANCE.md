@@ -1,0 +1,5 @@
+# Provenance
+
+The research artifacts were copied from [original source commit 4f490a42eae5ef017dc15e1bc0dbb49c84901257](https://github.com/Tesliana-code/vultr-qdrant-vertex-migration-lab/tree/4f490a42eae5ef017dc15e1bc0dbb49c84901257). Original paths, data, code and historical experiment labels are preserved. `SOURCE-BLOBS.txt` records source Git blob object IDs for the selected copied files; this is a Git object identity manifest, not SHA-256 checksums. The original recovery evidence includes its own SHA-256 manifest. Selected evidence is included, not the complete source tree or history. The original source remains the authoritative archive for omitted historical files. New research README, reproduction notes and provenance are editorial metadata, not experimental evidence.
+
+The source and destination blob IDs were compared before publication. No new cluster was provisioned or live verification run during the transfer. No license terms are inferred from the source; consult the author before reuse outside applicable rights.
